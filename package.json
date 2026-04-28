@@ -1,0 +1,49 @@
+{
+  "name": "iterm2-node",
+  "version": "0.1.0",
+  "description": "Node.js client library for the iTerm2 API, inspired by github.com/tmc/it2.",
+  "main": "src/index.js",
+  "types": "index.d.ts",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mmun/iterm2-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mmun/iterm2-node/issues"
+  },
+  "homepage": "https://github.com/mmun/iterm2-node#readme",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "require": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "proto",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "npm run test:unit",
+    "test:unit": "node --test test/*.test.js",
+    "test:e2e": "node --test test/e2e/*.test.js"
+  },
+  "keywords": [
+    "iterm2",
+    "terminal",
+    "automation",
+    "websocket",
+    "protobuf"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "protobufjs": "^7.4.0",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
